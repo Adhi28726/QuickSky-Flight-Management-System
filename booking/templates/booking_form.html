@@ -1,0 +1,25 @@
+{% extends 'main.html' %}
+{% block content %}<section class="panel">
+<h2>Book Your Flight</h2>
+<h3>{{data.airline}}-{{data.flight_no}}</h3>
+<p><strong>From :</strong> {{data.source}}</p>
+<p> <strong>To :</strong> {{data.destination}}</p>
+<p> <b>Departure:</b> {{data.departure}}</p>
+<p> <b>Price (₹):</b> {{data.price}} </p>
+
+{% if error %}<p class="error">{{ error }}</p>{% endif %}<form action="" method="POST">
+    {% csrf_token %}
+    <label for="">Passenger Name:</label>
+    <input type="text" name="pname" maxlength="30" id="" required>
+    <label for="">Seat Number:</label>
+    <select name="snum" id="" required>
+        <option value="" disabled selected>Select a Seat</option>
+        {% for seat in available %}
+        <option value="{{seat}}">{{seat}}</option>
+        {% empty %}
+        <option value="" disabled>No Seats Available</option>
+        {% endfor %}
+    </select>
+    <button type="submit">Confirm Booking</button>
+</form>
+</section>{% endblock %}

@@ -1,0 +1,19 @@
+{% extends 'main.html' %}
+{% block content %}<section class="panel">
+<h2>My Bookings</h2>
+{% for i in data %}
+        <h3>{{i.flight.airline}}-{{i.flight.flight_no}}</h3>
+        <p>
+            {{i.flight.source}} -> {{i.flight.destination}}
+        </p>
+        <p>Passenger:{{i.passenger}}</p>
+        <p>Seat Number:{{i.seat_num}}</p>
+        <p>Date of booking:{{i.booking_date}}</p>
+    <form action="{% url 'cancel' i.id %}" method="POST">
+    {% csrf_token %}
+    <button type="submit">Cancel Booking</button>
+    </form>
+    {% empty %}
+    <p>You Have not booked any flights yet</p>
+{% endfor %}
+</section>{% endblock %}

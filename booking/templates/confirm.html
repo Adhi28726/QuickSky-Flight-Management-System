@@ -1,0 +1,22 @@
+{% extends 'main.html' %}
+
+{% block content %}<section class="panel">
+        <h2>Booking Confirmed !</h2>
+        <p>Your flight has been booked successfully</p>
+        <hr>
+        <h3>Booking Details</h3>
+        <p>Booking Id: {{key.id}}</p>
+        <p>Passenger:{{key.passenger}}</p>
+        <p>Airline:{{key.flight.airline}}</p>
+        <p>Flight Number:{{key.flight.flight_no}}</p>
+        <p>Seat Number:{{key.seat_num}}</p>
+        <p>Date of booking:{{key.booking_date}}</p>
+        <p>From: {{key.flight.source}}</p>
+        <p>To: {{key.flight.destination}}</p>
+        <p>Price (₹): {{key.flight.price}}</p>
+        <p>Arrival:{{key.flight.arrival}}</p>
+        <p>Departure: {{key.flight.departure}}</p>
+        <a href="{% url 'my_bookings' %}">
+            <button type="button">View My Bookings</button>
+        </a>
+</section>{% endblock %}

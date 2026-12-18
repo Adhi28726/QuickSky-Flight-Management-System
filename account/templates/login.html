@@ -1,0 +1,1 @@
+{% extends 'main.html' %}{% block content %}<section class='panel auth'><h1>Welcome back</h1><form method='post'>{% csrf_token %}{{ form.as_p }}<button type='submit'>Login</button></form><p>New to QuickSky? <a href="{% url 'register' %}">Register</a></p></section>{% endblock %}
