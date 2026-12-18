@@ -36,29 +36,3 @@ The default settings are for local development only. For deployment, set `DJANGO
 
 ## Stack
 Python, Django, SQLite, Django ORM, HTML, CSS, Django templates.
-
-## Project Output
-
-### 1. Login Page
-![Login Page](screenshots/login.png)
-
-### 2. User Registration Page
-![Registration Page](screenshots/register.png)
-
-### 3. Flight Search Page
-![Flight Search](screenshots/flight-search.png)
-
-### 4. Available Flights
-![Available Flights](screenshots/available-flights.png)
-
-### 5. Seat Selection
-![Seat Selection](screenshots/seat-selection.png)
-
-### 6. Booking Confirmation
-![Booking Confirmation](screenshots/booking-confirmation.png)
-
-### 7. My Bookings
-![My Bookings](screenshots/my-bookings.png)
-
-### 8. Admin Dashboard
-![Admin Dashboard](screenshots/admin-dashboard.png)
